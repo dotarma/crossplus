@@ -75,6 +75,12 @@ powershell -ExecutionPolicy Bypass -File .\CrossPlus-Invert\Apply-Cursor.ps1 -Re
 
 ---
 
+## Breaking the 60 FPS `.ani` Cap — 144Hz / 240Hz VSync Engine ([CHRD](https://github.com/dotarma/CHRD))
+
+Windows' `.ani` binary format hard-caps frame rate at `JifRate = 1` (**60 FPS**). If you want true **144 / 240 / 360 FPS** VSync-locked hardware XOR cursor animations, check out the standalone companion daemon **[dotarma/CHRD](https://github.com/dotarma/CHRD)** (`DwmFlush()` + 1bpp `CreateCursor` + `SetSystemCursor`).
+
+---
+
 ## Building / Customizing from Source
 
 Requires Python 3.10+, `numpy`, and `Pillow`:

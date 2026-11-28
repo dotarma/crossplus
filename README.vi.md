@@ -75,6 +75,12 @@ powershell -ExecutionPolicy Bypass -File .\CrossPlus-Invert\Apply-Cursor.ps1 -Re
 
 ---
 
+## Phá trần 60 FPS của `.ani` — Engine VSync 144Hz / 240Hz ([CHRD](https://github.com/dotarma/CHRD))
+
+Định dạng `.ani` của Windows khóa cứng ở `JifRate = 1` (**60 FPS**). Nếu muốn chạy animation con trỏ **144 / 240 / 360 FPS** đồng bộ VSync mà vẫn giữ nguyên **100% hardware XOR invert 1bpp**, hãy dùng công cụ đi kèm độc lập **[dotarma/CHRD](https://github.com/dotarma/CHRD)** (`DwmFlush()` + 1bpp `CreateCursor` + `SetSystemCursor`).
+
+---
+
 ## Tùy chỉnh / Tự build lại
 
 Yêu cầu Python 3.10+, `numpy` và `Pillow`:
