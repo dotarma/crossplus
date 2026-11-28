@@ -1,0 +1,56 @@
+; Cross+ Invert - Minimalist Cross (+) Inverted Windows Cursor Scheme (60 FPS .ani)
+; Right-click this file -> Install (Windows 11: Show more options -> Install)
+; Then select "Cross+ Invert" in Mouse Properties -> Pointers.
+
+[Version]
+signature="$CHICAGO$"
+
+[DefaultInstall]
+CopyFiles = Scheme.Cur
+AddReg    = Scheme.Reg
+
+[DestinationDirs]
+Scheme.Cur = 10,"%CUR_DIR%"
+
+[Scheme.Reg]
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,%10%\%CUR_DIR%\%help%,%10%\%CUR_DIR%\%work%,%10%\%CUR_DIR%\%busy%,%10%\%CUR_DIR%\%cross%,%10%\%CUR_DIR%\%text%,%10%\%CUR_DIR%\%hand%,%10%\%CUR_DIR%\%unavailiable%,%10%\%CUR_DIR%\%vert%,%10%\%CUR_DIR%\%horz%,%10%\%CUR_DIR%\%dgn1%,%10%\%CUR_DIR%\%dgn2%,%10%\%CUR_DIR%\%move%,%10%\%CUR_DIR%\%alternate%,%10%\%CUR_DIR%\%link%,%10%\%CUR_DIR%\%pin%,%10%\%CUR_DIR%\%person%"
+
+[Scheme.Cur]
+%pointer%
+%help%
+%work%
+%busy%
+%cross%
+%text%
+%hand%
+%unavailiable%
+%vert%
+%horz%
+%dgn1%
+%dgn2%
+%move%
+%alternate%
+%link%
+%pin%
+%person%
+
+[Strings]
+CUR_DIR       = "Cursors\CrossPlus-Invert"
+SCHEME_NAME   = "Cross+ Invert"
+pointer       = "normal.cur"
+help          = "help.ani"
+work          = "working.ani"
+busy          = "busy.ani"
+cross         = "precision.cur"
+text          = "text.cur"
+hand          = "handwriting.cur"
+unavailiable  = "unavailable.cur"
+vert          = "vertical.cur"
+horz          = "horizontal.cur"
+dgn1          = "diagonal1.cur"
+dgn2          = "diagonal2.cur"
+move          = "move.cur"
+alternate     = "alternate.cur"
+link          = "link.ani"
+pin           = "pin.cur"
+person        = "person.cur"
